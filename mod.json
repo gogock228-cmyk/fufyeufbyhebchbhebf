@@ -1,0 +1,25 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "version": "v1.0.0",
+    "id": "local.pathfinder-bot",
+    "name": "Pathfinder Bot",
+    "developer": "local",
+    "description": "Simulates hundreds of input variants and plays the safe one. Learns from deaths.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Bot enabled", "default": true },
+        "toggle-key": { "type": "keybind", "name": "Toggle key", "default": "B" },
+        "variants": { "type": "int", "name": "Variants per search", "description": "How many dead ends the bot may explore in one search.", "default": 500, "min": 16, "max": 5000 },
+        "horizon": { "type": "int", "name": "Look ahead (ticks)", "description": "240 ticks = 1 second.", "default": 240, "min": 90, "max": 720 },
+        "decision-step": { "type": "int", "name": "Decision step (ticks)", "description": "Coarse step. 1-tick precision is used automatically when needed.", "default": 4, "min": 1, "max": 12 },
+        "recheck": { "type": "int", "name": "Re-check every (ticks)", "default": 4, "min": 1, "max": 30 },
+        "timing-window": { "type": "int", "name": "Timing centering (ticks)", "description": "Moves clicks to the middle of the safe window. 0 = off.", "default": 10, "min": 0, "max": 30 },
+        "freeze-while-thinking": { "type": "bool", "name": "Freeze while thinking", "description": "Pause the game on hard spots instead of lagging.", "default": true },
+        "frame-budget": { "type": "int", "name": "Thinking time per frame (ms)", "default": 25, "min": 4, "max": 200 },
+        "keep-progress": { "type": "bool", "name": "Save learned inputs", "description": "Keeps progress and the finished macro between sessions.", "default": true },
+        "safe-mode": { "type": "bool", "name": "Safe mode", "description": "Bot attempts do not save progress or completions.", "default": true },
+        "block-input": { "type": "bool", "name": "Block manual input", "default": true },
+        "show-hud": { "type": "bool", "name": "Show HUD", "default": true },
+        "show-path": { "type": "bool", "name": "Show predicted path", "default": true }
+    }
+}
